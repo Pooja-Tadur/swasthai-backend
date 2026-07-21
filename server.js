@@ -25,6 +25,8 @@ app.use('/api/health-risk', require('./routes/healthRiskRoutes'))
 app.use('/api/prescription', require('./routes/prescriptionRoutes'))
 app.use('/api/vitals', require('./routes/vitalsRoutes'))
 app.use('/api/ai-doctor', require('./routes/aiDoctorRoutes'))
+app.use('/api/outbreak', require('./routes/outbreakRoutes'))
+app.use('/api/community-report', require('./routes/communityRoutes'))
 app.get('/', (req, res) => res.json({ message: 'Swasth AI Backend Running ✅' }))
 
 mongoose.connect(process.env.MONGO_URI)
